@@ -743,7 +743,7 @@ video {
     Roboto, "Helvetica Neue", Arial, sans-serif;
   --maxw: 1320px;
   --gutter: clamp(1.5rem, 5vw, 4rem);
-  --t-hero-size: clamp(2.35rem, 7.8vw, 6.4rem);
+  --t-hero-size: clamp(1.75rem, 4.6vw, 4.5rem);
   --t-hero-track: -0.05em;
   --t-hero-leading: 0.92;
   --t-hero-home-lines: 2;
