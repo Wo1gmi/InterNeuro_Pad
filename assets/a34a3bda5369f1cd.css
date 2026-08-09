@@ -1640,7 +1640,6 @@ body {
   overflow: hidden;
 }
 .ed-team-plate img {
-  filter: grayscale(1);
 }
 @media (max-width: 720px) {
   .ed-team-plate {

@@ -2143,7 +2143,7 @@
                           path: "/_next/image",
                           loader: "default",
                           dangerouslyAllowSVG: !1,
-                          unoptimized: !1,
+                          unoptimized: !0,
                         },
                         children: r,
                       }),
@@ -6645,7 +6645,7 @@
           localPatterns: void 0,
           remotePatterns: [],
           qualities: void 0,
-          unoptimized: !1,
+          unoptimized: !0,
         };
     },
     9213: (e, t) => {

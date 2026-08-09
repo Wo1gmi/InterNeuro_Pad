@@ -310,7 +310,7 @@
             path: "/_next/image",
             loader: "default",
             dangerouslyAllowSVG: !1,
-            unoptimized: !1,
+            unoptimized: !0,
           },
         });
         for (let [e, i] of Object.entries(t)) void 0 === i && delete t[e];
@@ -421,7 +421,7 @@
           path: "/_next/image",
           loader: "default",
           dangerouslyAllowSVG: !1,
-          unoptimized: !1,
+          unoptimized: !0,
         };
       function h(e, t, i, r, o, n, l) {
         let s = null == e ? void 0 : e.src;
