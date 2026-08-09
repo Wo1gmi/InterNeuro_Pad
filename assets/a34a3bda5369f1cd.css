@@ -1639,8 +1639,6 @@ body {
   background: var(--hair-soft);
   overflow: hidden;
 }
-.ed-team-plate img {
-}
 @media (max-width: 720px) {
   .ed-team-plate {
     aspect-ratio: 16/11;
