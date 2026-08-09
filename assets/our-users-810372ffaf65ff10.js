@@ -773,7 +773,7 @@
               : (0, i.jsxs)("button", {
                   type: "button",
                   onClick: () => u(!0),
-                  "aria-label": "Play: ".concat(s),
+                  "aria-label": "Смотреть: ".concat(s),
                   style: j
                     ? {
                         backgroundImage: "url(".concat(y, ")"),

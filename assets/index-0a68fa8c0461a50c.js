@@ -561,7 +561,7 @@
                   children: [
                     (0, s.jsx)("title", {
                       className: "jsx-3930581800f2fe40",
-                      children: "MouthPad: the hands-free touchpad",
+                      children: "MouthPad: тачпад без помощи рук",
                     }),
                     (0, s.jsx)("meta", {
                       name: "description",
@@ -581,7 +581,7 @@
                     }),
                     (0, s.jsx)("meta", {
                       property: "og:title",
-                      content: "MouthPad: the hands-free touchpad",
+                      content: "MouthPad: тачпад без помощи рук",
                       className: "jsx-3930581800f2fe40",
                     }),
                     (0, s.jsx)("meta", {
@@ -646,21 +646,9 @@
                             children: "MouthPad",
                           }),
                         }),
-                        (0, s.jsxs)("h1", {
+                        (0, s.jsx)("h1", {
                           className: "jsx-3930581800f2fe40 ed-hero-h",
-                          children: [
-                            "One of the wor",
-                            (0, s.jsx)("span", {
-                              className: "jsx-3930581800f2fe40 kern-l",
-                              children: "l",
-                            }),
-                            "d’s first",
-                            (0, s.jsx)("br", {
-                              "aria-hidden": "true",
-                              className: "jsx-3930581800f2fe40",
-                            }),
-                            "hands-free touchpad.",
-                          ],
+                          children: "Расширяя свои возможности",
                         }),
                         (0, s.jsx)("figure", {
                           className:
@@ -1378,7 +1366,7 @@
               : (0, s.jsxs)("button", {
                   type: "button",
                   onClick: () => p(!0),
-                  "aria-label": "Play: ".concat(r),
+                  "aria-label": "Смотреть: ".concat(r),
                   style: w
                     ? {
                         backgroundImage: "url(".concat(g, ")"),

@@ -3383,7 +3383,7 @@
                       (0, r.jsx)(m(), {
                         href: "/mailing-list",
                         className: "ed-secondary",
-                        children: "or join the mailing list",
+                        children: "или подпишитесь на рассылку",
                       }),
                     ],
                   }),
@@ -3701,7 +3701,7 @@
                   ],
                 }),
                 (0, r.jsx)("nav", {
-                  "aria-label": "Site",
+                  "aria-label": "Навигация по сайту",
                   children: (0, r.jsxs)("ul", {
                     className: "ed-sheet-list",
                     children: [
