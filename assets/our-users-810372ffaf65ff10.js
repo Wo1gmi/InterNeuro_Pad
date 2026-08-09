@@ -91,7 +91,7 @@
             (0, i.jsx)(o(), {
               id: "a1ed8f906ac116",
               children:
-                ".u-entry.jsx-a1ed8f906ac116{border-top:1px solid var(--hair);padding-block:clamp(2.5rem,6vw,4.5rem)}.u-entry-h.jsx-a1ed8f906ac116{font-size:var(--t-way-size);line-height:var(--t-way-leading);letter-spacing:var(--t-way-track);font-weight:600;max-width:20ch;text-wrap:balance}.u-quote.jsx-a1ed8f906ac116{margin-top:clamp(1.1rem,2.5vw,1.6rem);max-width:62ch}.u-quote.jsx-a1ed8f906ac116 p.jsx-a1ed8f906ac116{font-size:var(--t-body-size);line-height:var(--t-body-leading);letter-spacing:var(--t-body-track);color:var(--ink-72)}.u-quote.jsx-a1ed8f906ac116 p.jsx-a1ed8f906ac116+p.jsx-a1ed8f906ac116{margin-top:.9em}.u-attr.jsx-a1ed8f906ac116{margin-top:clamp(1.2rem,2.5vw,1.6rem)}.u-media.jsx-a1ed8f906ac116{margin:clamp(1.6rem,3.5vw,2.4rem)0 0;width:100%;max-width:36rem}.u-media--portrait.jsx-a1ed8f906ac116{max-width:36rem}.u-frame.jsx-a1ed8f906ac116{position:relative;aspect-ratio:16/9;border:1px solid var(--hair);background:var(--hair-soft)}.u-frame.jsx-a1ed8f906ac116 iframe.jsx-a1ed8f906ac116{position:absolute;inset:0;width:100%;height:100%;border:0}.u-still.jsx-a1ed8f906ac116{position:relative;width:100%;border:1px solid var(--hair);background:var(--hair-soft);overflow:hidden}.u-still.jsx-a1ed8f906ac116 img{filter:grayscale(1)}.u-still--color.jsx-a1ed8f906ac116 img{filter:none}figcaption.jsx-a1ed8f906ac116{margin-top:.7rem;font-size:var(--t-caption-size);letter-spacing:var(--t-caption-track);line-height:1.5;color:var(--ink-58);max-width:52ch}",
+                ".u-entry.jsx-a1ed8f906ac116{border-top:1px solid var(--hair);padding-block:clamp(2.5rem,6vw,4.5rem)}.u-entry-h.jsx-a1ed8f906ac116{font-size:var(--t-way-size);line-height:var(--t-way-leading);letter-spacing:var(--t-way-track);font-weight:600;text-wrap:balance}.u-quote.jsx-a1ed8f906ac116{margin-top:clamp(1.1rem,2.5vw,1.6rem);}.u-quote.jsx-a1ed8f906ac116 p.jsx-a1ed8f906ac116{font-size:var(--t-body-size);line-height:var(--t-body-leading);letter-spacing:var(--t-body-track);color:var(--ink-72)}.u-quote.jsx-a1ed8f906ac116 p.jsx-a1ed8f906ac116+p.jsx-a1ed8f906ac116{margin-top:.9em}.u-attr.jsx-a1ed8f906ac116{margin-top:clamp(1.2rem,2.5vw,1.6rem)}.u-media.jsx-a1ed8f906ac116{margin:clamp(1.6rem,3.5vw,2.4rem)0 0;width:100%;max-width:36rem}.u-media--portrait.jsx-a1ed8f906ac116{max-width:36rem}.u-frame.jsx-a1ed8f906ac116{position:relative;aspect-ratio:16/9;border:1px solid var(--hair);background:var(--hair-soft)}.u-frame.jsx-a1ed8f906ac116 iframe.jsx-a1ed8f906ac116{position:absolute;inset:0;width:100%;height:100%;border:0}.u-still.jsx-a1ed8f906ac116{position:relative;width:100%;border:1px solid var(--hair);background:var(--hair-soft);overflow:hidden}.u-still.jsx-a1ed8f906ac116 img{filter:grayscale(1)}.u-still--color.jsx-a1ed8f906ac116 img{filter:none}figcaption.jsx-a1ed8f906ac116{margin-top:.7rem;font-size:var(--t-caption-size);letter-spacing:var(--t-caption-track);line-height:1.5;color:var(--ink-58);}",
             }),
           ],
         });
@@ -204,7 +204,7 @@
             }),
           },
           {
-            title: "Truly a game-changer",
+            title: "Настоящий прорыв",
             quote: [
               (0, i.jsxs)(i.Fragment, {
                 children: [
@@ -233,7 +233,6 @@
             quote: [
               (0, i.jsxs)(i.Fragment, {
                 children: [
-                  "The ",
                   (0, i.jsx)(p.A, {}),
                   " — это настоящий прорыв! Я так привык управлять руками, и именно этого мне не хватало. Огромное спасибо, что придумали эту технологию. Это всё, чего я хотел, и даже больше. Она сильно облегчает мою работу. Моя жизнь стала намного проще.",
                 ],
@@ -246,7 +245,6 @@
             quote: [
               (0, i.jsxs)(i.Fragment, {
                 children: [
-                  "The ",
                   (0, i.jsx)(p.A, {}),
                   " — довольно гениальное устройство. Я пользуюсь им уже около месяца. Оно вполне интуитивно понятно и работает за счёт сочетания движений головы и языка. Я освоился всего за час экспериментов.",
                 ],
@@ -645,7 +643,7 @@
                 (0, i.jsx)(o(), {
                   id: "4f1dc49fe154d0c",
                   children:
-                    ".u-archive.jsx-4f1dc49fe154d0c{padding-top:clamp(2rem,6vw,4rem)}.u-archive-h.jsx-4f1dc49fe154d0c{margin-top:clamp(1.75rem,4vw,3rem);font-size:var(--t-section-size);line-height:var(--t-section-leading);letter-spacing:var(--t-section-track);font-weight:600;text-wrap:balance}.u-lede.jsx-4f1dc49fe154d0c{margin-top:var(--page-body-gap);max-width:52ch;font-size:var(--t-body-size);line-height:var(--t-body-leading);letter-spacing:var(--t-body-track);color:var(--ink-72)}.u-list.jsx-4f1dc49fe154d0c{margin-top:clamp(2.5rem,6vw,4rem);border-bottom:1px solid var(--hair)}.u-share.jsx-4f1dc49fe154d0c{padding-block:clamp(3.5rem,9vw,7rem)}.u-share-h.jsx-4f1dc49fe154d0c{font-size:var(--t-way-size);line-height:var(--t-way-leading);letter-spacing:var(--t-way-track);font-weight:600;max-width:20ch;text-wrap:balance}.u-share-body.jsx-4f1dc49fe154d0c{margin-top:clamp(1rem,2.5vw,1.5rem);max-width:52ch;font-size:var(--t-body-size);line-height:var(--t-body-leading);letter-spacing:var(--t-body-track);color:var(--ink-72)}",
+                    ".u-archive.jsx-4f1dc49fe154d0c{padding-top:clamp(2rem,6vw,4rem)}.u-archive-h.jsx-4f1dc49fe154d0c{margin-top:clamp(1.75rem,4vw,3rem);font-size:var(--t-section-size);line-height:var(--t-section-leading);letter-spacing:var(--t-section-track);font-weight:600;text-wrap:balance}.u-lede.jsx-4f1dc49fe154d0c{margin-top:var(--page-body-gap);font-size:var(--t-body-size);line-height:var(--t-body-leading);letter-spacing:var(--t-body-track);color:var(--ink-72)}.u-list.jsx-4f1dc49fe154d0c{margin-top:clamp(2.5rem,6vw,4rem);border-bottom:1px solid var(--hair)}.u-share.jsx-4f1dc49fe154d0c{padding-block:clamp(3.5rem,9vw,7rem)}.u-share-h.jsx-4f1dc49fe154d0c{font-size:var(--t-way-size);line-height:var(--t-way-leading);letter-spacing:var(--t-way-track);font-weight:600;text-wrap:balance}.u-share-body.jsx-4f1dc49fe154d0c{margin-top:clamp(1rem,2.5vw,1.5rem);font-size:var(--t-body-size);line-height:var(--t-body-leading);letter-spacing:var(--t-body-track);color:var(--ink-72)}",
                 }),
               ],
             })

@@ -743,7 +743,7 @@ video {
     Roboto, "Helvetica Neue", Arial, sans-serif;
   --maxw: 1320px;
   --gutter: clamp(1.5rem, 5vw, 4rem);
-  --t-hero-size: clamp(2.75rem, 9vw, 7.5rem);
+  --t-hero-size: clamp(2.35rem, 7.8vw, 6.4rem);
   --t-hero-track: -0.05em;
   --t-hero-leading: 0.92;
   --t-hero-home-lines: 2;
@@ -950,8 +950,7 @@ body {
   font-size: 0.8125rem;
   line-height: 1.5;
   color: var(--ink-58);
-  max-width: 60ch;
-}
+  }
 .ed-ext-arrow {
   width: 1em;
   height: 1em;
@@ -1560,8 +1559,7 @@ body {
 }
 .careers-detail .careers-detail-head h1 {
   margin-top: clamp(1.75rem, 4vw, 3rem);
-  max-width: 22ch;
-}
+  }
 .careers-detail .careers-detail-head .meta {
   margin-top: 1rem;
   font-size: var(--t-caption-size);
@@ -1569,7 +1567,6 @@ body {
   color: var(--ink-58);
 }
 .careers-detail .careers-jd {
-  max-width: 62ch;
   margin-top: clamp(2.5rem, 5vw, 4rem);
   font-size: var(--t-body-size);
   line-height: var(--t-body-leading);
@@ -1765,7 +1762,6 @@ body {
   font-size: var(--t-caption-size);
   letter-spacing: var(--t-caption-track);
   line-height: 1.45;
-  max-width: 64ch;
   transition: color 0.2s var(--ease);
 }
 .press-arrow {
@@ -1878,7 +1874,6 @@ body {
   color: var(--ink);
 }
 .contact-us__modal__result-body {
-  max-width: 34ch;
   font-size: var(--t-body-size);
   line-height: var(--t-body-leading);
   letter-spacing: var(--t-body-track);
@@ -2008,8 +2003,7 @@ body {
   letter-spacing: var(--t-hero-track);
   font-weight: 600;
   text-wrap: balance;
-  max-width: 16ch;
-}
+  }
 .vox-page .hero-figure img {
   height: auto;
   display: block;
@@ -2070,8 +2064,7 @@ body {
   font-size: var(--t-caption-size);
   color: var(--ink);
   letter-spacing: var(--t-caption-track);
-  max-width: 40ch;
-}
+  }
 .vox-page .hero-caption .scroll {
   flex-shrink: 0;
   display: inline-flex;
@@ -2090,12 +2083,10 @@ body {
   line-height: var(--t-manifesto-leading);
   font-weight: 500;
   letter-spacing: var(--t-manifesto-track);
-  max-width: 20ch;
   text-wrap: balance;
 }
 .vox-page .manifesto .body {
   margin-top: clamp(1.75rem, 3.5vw, 2.5rem);
-  max-width: 46ch;
   font-size: clamp(1.0625rem, 1.45vw, 1.3125rem);
   line-height: 1.55;
   color: var(--ink);
@@ -2135,8 +2126,7 @@ body {
   font-size: var(--t-caption-size);
   color: var(--ink);
   letter-spacing: var(--t-caption-track);
-  max-width: 42ch;
-}
+  }
 .vox-page .worn .worn-caption .idx {
   flex-shrink: 0;
 }
@@ -2150,12 +2140,10 @@ body {
   font-size: var(--t-section-size);
   line-height: var(--t-section-leading);
   letter-spacing: var(--t-section-track);
-  max-width: 18ch;
   text-wrap: balance;
 }
 .vox-page .section-head .lede {
   margin-top: 1.5rem;
-  max-width: 46ch;
   font-size: clamp(1.0625rem, 1.4vw, 1.25rem);
   line-height: 1.55;
   color: var(--ink);
@@ -2239,8 +2227,7 @@ body {
   padding-block: clamp(3rem, 8vw, 6rem);
 }
 .vox-page .interface .lede {
-  max-width: 58ch;
-}
+  }
 .vox-page .ways {
   list-style: none;
   margin-top: clamp(2rem, 5vw, 3.5rem);
@@ -2264,12 +2251,10 @@ body {
   font-size: var(--t-way-size);
   line-height: var(--t-way-leading);
   letter-spacing: var(--t-way-track);
-  max-width: 20ch;
   text-wrap: balance;
 }
 .vox-page .ways p {
   margin-top: 1rem;
-  max-width: 42ch;
   font-size: clamp(1rem, 1.3vw, 1.125rem);
   line-height: 1.55;
   color: var(--ink);
@@ -2313,7 +2298,6 @@ body {
   line-height: var(--t-section-leading);
   font-weight: 600;
   letter-spacing: var(--t-section-track);
-  max-width: 18ch;
   text-wrap: balance;
 }
 .vox-page .film-wrap {
@@ -2341,7 +2325,6 @@ body {
   line-height: var(--t-section-leading);
   font-weight: 600;
   letter-spacing: var(--t-section-track);
-  max-width: 18ch;
   text-wrap: balance;
 }
 .vox-page .vox-demo-stage {
@@ -2434,8 +2417,7 @@ body {
   line-height: 1.5;
   letter-spacing: var(--t-caption-track);
   color: var(--ink-58);
-  max-width: 52ch;
-}
+  }
 @media (prefers-reduced-motion: reduce) {
   .vox-page .vox-demo-caret,
   .vox-page .vox-demo-stage:before {
@@ -2451,12 +2433,10 @@ body {
   line-height: var(--t-section-leading);
   font-weight: 600;
   letter-spacing: var(--t-section-track);
-  max-width: 18ch;
   text-wrap: balance;
 }
 .vox-page .together-body {
   margin-top: clamp(1.5rem, 3vw, 2rem);
-  max-width: 62ch;
   font-size: clamp(1.0625rem, 1.45vw, 1.3125rem);
   line-height: 1.55;
   color: var(--ink);
@@ -2486,7 +2466,6 @@ body {
   line-height: var(--t-manifesto-leading);
   font-weight: 500;
   letter-spacing: var(--t-manifesto-track);
-  max-width: 19ch;
   text-wrap: balance;
 }
 .vox-page .maker {
@@ -2514,7 +2493,6 @@ body {
   font-size: var(--t-way-size);
   line-height: var(--t-way-leading);
   letter-spacing: var(--t-way-track);
-  max-width: 14ch;
   text-wrap: balance;
 }
 .vox-page .maker .body {
@@ -2527,8 +2505,7 @@ body {
   line-height: 1.6;
   color: var(--ink);
   letter-spacing: -0.011em;
-  max-width: 50ch;
-}
+  }
 .vox-page .maker .body p strong {
   color: var(--ink);
   font-weight: 600;
@@ -2591,8 +2568,7 @@ body {
   line-height: 1.55;
   color: var(--ink);
   letter-spacing: -0.011em;
-  max-width: 42ch;
-}
+  }
 .vox-page .pitch + .pitch {
   margin-top: clamp(1rem, 2vw, 1.4rem);
 }
@@ -2627,7 +2603,6 @@ body {
   font-weight: 600;
   line-height: 1;
   letter-spacing: -0.04em;
-  max-width: 18ch;
   text-wrap: balance;
 }
 @media (min-width: 1000px) {

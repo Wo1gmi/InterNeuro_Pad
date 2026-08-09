@@ -544,6 +544,11 @@
             href: "https://notes.andymatuschak.org/Augmental",
           },
         ],
+        y = (e, t, a, o) => {
+          let n = Math.abs(e) % 100,
+            s = n % 10;
+          return n > 10 && n < 20 ? o : s > 1 && s < 5 ? a : 1 === s ? t : o;
+        },
         m = (e) => {
           let t = Date.parse(e.replace(/^Sept\b/, "Sep"));
           return Number.isNaN(t) ? 0 : t;
@@ -553,22 +558,22 @@
           if (!t) return e;
           let a = new Date(t),
             o = [
-              "Jan",
-              "Feb",
-              "Mar",
-              "Apr",
-              "May",
-              "Jun",
-              "Jul",
-              "Aug",
-              "Sep",
-              "Oct",
-              "Nov",
-              "Dec",
+              "января",
+              "февраля",
+              "марта",
+              "апреля",
+              "мая",
+              "июня",
+              "июля",
+              "августа",
+              "сентября",
+              "октября",
+              "ноября",
+              "декабря",
             ][a.getMonth()];
           return ""
+            .concat(a.getDate(), " ")
             .concat(o, " ")
-            .concat(a.getDate(), ", ")
             .concat(a.getFullYear());
         },
         g = () => {
@@ -653,7 +658,11 @@
                       }),
                       (0, o.jsxs)("span", {
                         className: "ed-label idx",
-                        children: [d.length, " stories"],
+                        children: [
+                          d.length,
+                          " ",
+                          y(d.length, "публикация", "публикации", "публикаций"),
+                        ],
                       }),
                     ],
                   }),
@@ -782,11 +791,15 @@
                   children: [
                     (0, o.jsx)("span", {
                       className: "jsx-276505ae17895be ed-label",
-                      children: "News",
+                      children: "Новости",
                     }),
                     (0, o.jsxs)("span", {
                       className: "jsx-276505ae17895be ed-label idx",
-                      children: [t.length, " posts"],
+                      children: [
+                        t.length,
+                        " ",
+                        y(t.length, "новость", "новости", "новостей"),
+                      ],
                     }),
                   ],
                 }),
@@ -836,7 +849,7 @@
             (0, o.jsx)(s(), {
               id: "276505ae17895be",
               children:
-                '.news-list.jsx-276505ae17895be{list-style:none;margin:clamp(2rem,5vw,3.5rem)0 0;padding:0;border-top:1px solid var(--hair)}.news-list.jsx-276505ae17895be li.jsx-276505ae17895be{border-bottom:1px solid var(--hair)}.news-list.jsx-276505ae17895be .news-row{display:grid;grid-template-columns:8rem 1fr auto;grid-template-areas:"date title arrow""date summary arrow";gap:.35rem var(--idx-gap);align-items:baseline;padding-block:clamp(1.5rem,3.5vw,2.25rem);text-decoration:none;color:var(--ink)}.news-list.jsx-276505ae17895be .news-date{grid-area:date;color:var(--ink-58);font-variant-numeric:tabular-nums;padding-top:.15rem}.news-list.jsx-276505ae17895be .news-title{grid-area:title;font-size:var(--t-key-size);font-weight:600;letter-spacing:var(--t-key-track);line-height:1.2;transition:opacity.2s var(--ease)}.news-list.jsx-276505ae17895be .news-summary{grid-area:summary;font-size:var(--t-caption-size);letter-spacing:var(--t-caption-track);line-height:1.5;color:var(--ink-72);max-width:60ch}.news-list.jsx-276505ae17895be .news-arrow{grid-area:arrow;align-self:center;color:var(--ink-40);transition:transform.25s var(--ease),color.25s var(--ease)}.news-list.jsx-276505ae17895be .news-row:hover .news-title{opacity:.6}.news-list.jsx-276505ae17895be .news-row:hover .news-arrow{color:var(--ink);transform:translatex(.3rem)}@media(max-width:640px){.news-list.jsx-276505ae17895be .news-row{grid-template-columns:1fr auto;grid-template-areas:"date arrow""title arrow""summary arrow";gap:.5rem 1.5rem}}',
+                '.news-list.jsx-276505ae17895be{list-style:none;margin:clamp(2rem,5vw,3.5rem)0 0;padding:0;border-top:1px solid var(--hair)}.news-list.jsx-276505ae17895be li.jsx-276505ae17895be{border-bottom:1px solid var(--hair)}.news-list.jsx-276505ae17895be .news-row{display:grid;grid-template-columns:8rem 1fr auto;grid-template-areas:"date title arrow""date summary arrow";gap:.35rem var(--idx-gap);align-items:baseline;padding-block:clamp(1.5rem,3.5vw,2.25rem);text-decoration:none;color:var(--ink)}.news-list.jsx-276505ae17895be .news-date{grid-area:date;color:var(--ink-58);font-variant-numeric:tabular-nums;padding-top:.15rem}.news-list.jsx-276505ae17895be .news-title{grid-area:title;font-size:var(--t-key-size);font-weight:600;letter-spacing:var(--t-key-track);line-height:1.2;transition:opacity.2s var(--ease)}.news-list.jsx-276505ae17895be .news-summary{grid-area:summary;font-size:var(--t-caption-size);letter-spacing:var(--t-caption-track);line-height:1.5;color:var(--ink-72);}.news-list.jsx-276505ae17895be .news-arrow{grid-area:arrow;align-self:center;color:var(--ink-40);transition:transform.25s var(--ease),color.25s var(--ease)}.news-list.jsx-276505ae17895be .news-row:hover .news-title{opacity:.6}.news-list.jsx-276505ae17895be .news-row:hover .news-arrow{color:var(--ink);transform:translatex(.3rem)}@media(max-width:640px){.news-list.jsx-276505ae17895be .news-row{grid-template-columns:1fr auto;grid-template-areas:"date arrow""title arrow""summary arrow";gap:.5rem 1.5rem}}',
             }),
           ],
         });

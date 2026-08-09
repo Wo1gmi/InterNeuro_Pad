@@ -134,7 +134,7 @@
                 children: [
                   (0, c.jsx)("title", {
                     className: "jsx-6e40ec5f9ad7bc3f",
-                    children: "Cart: MouthPad",
+                    children: "Корзина: MouthPad",
                   }),
                   (0, c.jsx)("meta", {
                     name: "robots",
@@ -152,7 +152,7 @@
                       className: "jsx-6e40ec5f9ad7bc3f ed-chapter",
                       children: (0, c.jsx)("span", {
                         className: "jsx-6e40ec5f9ad7bc3f ed-label",
-                        children: "Cart",
+                        children: "Корзина",
                       }),
                     }),
                     (0, c.jsx)("h1", {
@@ -198,7 +198,7 @@
                                         "Вам понадобится стоматологический скан у своего стоматолога или местного провайдера — обычно это стоит 5\xa0000–10\xa0000\xa0₽.",
                                         "Мы вышлем инструкции по сканированию после оформления заказа.",
                                         e.shipWindow
-                                          ? "Ships ".concat(
+                                          ? "Отправка ".concat(
                                               x(e.shipWindow),
                                               ".",
                                             )
@@ -208,7 +208,7 @@
                                         .join(" ")
                                     : [
                                         e.shipWindow
-                                          ? "Ships ".concat(
+                                          ? "Отправка ".concat(
                                               x(e.shipWindow),
                                               ".",
                                             )
@@ -265,7 +265,7 @@
                                           onClick: () => a(e.sku),
                                           className:
                                             "jsx-6e40ec5f9ad7bc3f cart-remove",
-                                          children: "Remove",
+                                          children: "Удалить",
                                         }),
                                       ],
                                     }),
@@ -280,7 +280,7 @@
                             children: [
                               (0, c.jsx)("span", {
                                 className: "jsx-6e40ec5f9ad7bc3f ed-label",
-                                children: "Subtotal",
+                                children: "Промежуточный итог",
                               }),
                               (0, c.jsx)("span", {
                                 className: "jsx-6e40ec5f9ad7bc3f cart-subtotal",
@@ -324,7 +324,7 @@
                             },
                             className:
                               "jsx-6e40ec5f9ad7bc3f ed-btn ed-btn--noarrow cart-checkout",
-                            children: "Checkout",
+                            children: "Оформить заказ",
                           }),
                           (0, c.jsxs)("p", {
                             className:
@@ -357,7 +357,7 @@
               (0, c.jsx)(n(), {
                 id: "6e40ec5f9ad7bc3f",
                 children:
-                  ".cart-page.jsx-6e40ec5f9ad7bc3f{width:100%;text-align:left;padding-block:clamp(2rem,6vw,4rem)clamp(4rem,10vw,7rem)}.cart-wrap.jsx-6e40ec5f9ad7bc3f{max-width:900px}.cart-title.jsx-6e40ec5f9ad7bc3f{margin-top:clamp(1.75rem,4vw,3rem);font-size:var(--t-section-size);font-weight:600;line-height:var(--t-section-leading);letter-spacing:var(--t-section-track)}.cart-muted.jsx-6e40ec5f9ad7bc3f{color:var(--ink-58);font-size:var(--t-body-size);letter-spacing:var(--t-body-track)}.cart-empty.jsx-6e40ec5f9ad7bc3f{margin-top:clamp(2rem,5vw,3rem);border-top:1px solid var(--hair);padding-top:clamp(2rem,5vw,3rem)}.cart-vox-batch-2.jsx-6e40ec5f9ad7bc3f{margin-top:1.25rem;max-width:58ch;color:var(--ink-72);font-size:var(--t-body-size);letter-spacing:var(--t-body-track)}.cart-empty-links.jsx-6e40ec5f9ad7bc3f{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:1rem}.cart-lines.jsx-6e40ec5f9ad7bc3f{list-style:none;margin-top:clamp(2rem,5vw,3rem);padding:0}.cart-line.jsx-6e40ec5f9ad7bc3f{display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem;border-top:1px solid var(--hair);padding-block:clamp(1.5rem,3vw,2rem)}.cart-line.jsx-6e40ec5f9ad7bc3f:last-child{border-bottom:1px solid var(--hair)}.cart-line-name.jsx-6e40ec5f9ad7bc3f{font-size:var(--t-key-size);font-weight:600;letter-spacing:var(--t-key-track)}.cart-line-terms.jsx-6e40ec5f9ad7bc3f{margin-top:.65rem;max-width:46ch;color:var(--ink-72);font-size:var(--t-body-size);letter-spacing:var(--t-body-track);line-height:1.5}.cart-line-terms.jsx-6e40ec5f9ad7bc3f+.cart-line-terms.jsx-6e40ec5f9ad7bc3f{margin-top:.9rem}.cart-qty.jsx-6e40ec5f9ad7bc3f{margin-top:1rem;display:flex;align-items:center;gap:.9rem}.cart-qty-btn.jsx-6e40ec5f9ad7bc3f{width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--hair);background:transparent;color:var(--ink);font-size:var(--t-body-size);line-height:1;cursor:pointer;transition:border-color.2s var(--ease),color.2s var(--ease)}.cart-qty-btn.jsx-6e40ec5f9ad7bc3f:hover:not(:disabled){border-color:var(--ink)}.cart-qty-btn.jsx-6e40ec5f9ad7bc3f:disabled{opacity:.3;cursor:not-allowed}.cart-qty-val.jsx-6e40ec5f9ad7bc3f{min-width:1.5ch;text-align:center;font-size:var(--t-body-size);font-variant-numeric:tabular-nums}.cart-line-side.jsx-6e40ec5f9ad7bc3f{display:flex;flex-direction:column;align-items:flex-end;gap:.75rem;flex-shrink:0}.cart-line-amount.jsx-6e40ec5f9ad7bc3f{font-size:1.0625rem;font-weight:500;font-variant-numeric:tabular-nums;letter-spacing:-.015em}.cart-remove.jsx-6e40ec5f9ad7bc3f{background:transparent;border:0;padding:0;cursor:pointer;font-size:var(--caps-size);font-weight:500;text-transform:uppercase;letter-spacing:var(--caps-track);color:var(--ink-58);transition:color.2s var(--ease)}.cart-remove.jsx-6e40ec5f9ad7bc3f:hover{color:var(--ink)}.cart-summary.jsx-6e40ec5f9ad7bc3f{margin-top:clamp(2rem,4vw,2.5rem);display:flex;justify-content:space-between;align-items:baseline}.cart-subtotal.jsx-6e40ec5f9ad7bc3f{font-size:clamp(1.875rem,3vw,2.5rem);font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.03em}.cart-checkout.jsx-6e40ec5f9ad7bc3f{margin-top:clamp(1.75rem,3.5vw,2.5rem)}.cart-checkout-note.jsx-6e40ec5f9ad7bc3f{margin-top:1rem;font-size:.8125rem;color:var(--ink-58);max-width:52ch}.cart-give-note.jsx-6e40ec5f9ad7bc3f{margin-top:.75rem;font-size:.8125rem;color:var(--ink-58);max-width:52ch}",
+                  ".cart-page.jsx-6e40ec5f9ad7bc3f{width:100%;text-align:left;padding-block:clamp(2rem,6vw,4rem)clamp(4rem,10vw,7rem)}.cart-wrap.jsx-6e40ec5f9ad7bc3f{max-width:900px}.cart-title.jsx-6e40ec5f9ad7bc3f{margin-top:clamp(1.75rem,4vw,3rem);font-size:var(--t-section-size);font-weight:600;line-height:var(--t-section-leading);letter-spacing:var(--t-section-track)}.cart-muted.jsx-6e40ec5f9ad7bc3f{color:var(--ink-58);font-size:var(--t-body-size);letter-spacing:var(--t-body-track)}.cart-empty.jsx-6e40ec5f9ad7bc3f{margin-top:clamp(2rem,5vw,3rem);border-top:1px solid var(--hair);padding-top:clamp(2rem,5vw,3rem)}.cart-vox-batch-2.jsx-6e40ec5f9ad7bc3f{margin-top:1.25rem;color:var(--ink-72);font-size:var(--t-body-size);letter-spacing:var(--t-body-track)}.cart-empty-links.jsx-6e40ec5f9ad7bc3f{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:1rem}.cart-lines.jsx-6e40ec5f9ad7bc3f{list-style:none;margin-top:clamp(2rem,5vw,3rem);padding:0}.cart-line.jsx-6e40ec5f9ad7bc3f{display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem;border-top:1px solid var(--hair);padding-block:clamp(1.5rem,3vw,2rem)}.cart-line.jsx-6e40ec5f9ad7bc3f:last-child{border-bottom:1px solid var(--hair)}.cart-line-name.jsx-6e40ec5f9ad7bc3f{font-size:var(--t-key-size);font-weight:600;letter-spacing:var(--t-key-track)}.cart-line-terms.jsx-6e40ec5f9ad7bc3f{margin-top:.65rem;color:var(--ink-72);font-size:var(--t-body-size);letter-spacing:var(--t-body-track);line-height:1.5}.cart-line-terms.jsx-6e40ec5f9ad7bc3f+.cart-line-terms.jsx-6e40ec5f9ad7bc3f{margin-top:.9rem}.cart-qty.jsx-6e40ec5f9ad7bc3f{margin-top:1rem;display:flex;align-items:center;gap:.9rem}.cart-qty-btn.jsx-6e40ec5f9ad7bc3f{width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--hair);background:transparent;color:var(--ink);font-size:var(--t-body-size);line-height:1;cursor:pointer;transition:border-color.2s var(--ease),color.2s var(--ease)}.cart-qty-btn.jsx-6e40ec5f9ad7bc3f:hover:not(:disabled){border-color:var(--ink)}.cart-qty-btn.jsx-6e40ec5f9ad7bc3f:disabled{opacity:.3;cursor:not-allowed}.cart-qty-val.jsx-6e40ec5f9ad7bc3f{min-width:1.5ch;text-align:center;font-size:var(--t-body-size);font-variant-numeric:tabular-nums}.cart-line-side.jsx-6e40ec5f9ad7bc3f{display:flex;flex-direction:column;align-items:flex-end;gap:.75rem;flex-shrink:0}.cart-line-amount.jsx-6e40ec5f9ad7bc3f{font-size:1.0625rem;font-weight:500;font-variant-numeric:tabular-nums;letter-spacing:-.015em}.cart-remove.jsx-6e40ec5f9ad7bc3f{background:transparent;border:0;padding:0;cursor:pointer;font-size:var(--caps-size);font-weight:500;text-transform:uppercase;letter-spacing:var(--caps-track);color:var(--ink-58);transition:color.2s var(--ease)}.cart-remove.jsx-6e40ec5f9ad7bc3f:hover{color:var(--ink)}.cart-summary.jsx-6e40ec5f9ad7bc3f{margin-top:clamp(2rem,4vw,2.5rem);display:flex;justify-content:space-between;align-items:baseline}.cart-subtotal.jsx-6e40ec5f9ad7bc3f{font-size:clamp(1.875rem,3vw,2.5rem);font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.03em}.cart-checkout.jsx-6e40ec5f9ad7bc3f{margin-top:clamp(1.75rem,3.5vw,2.5rem)}.cart-checkout-note.jsx-6e40ec5f9ad7bc3f{margin-top:1rem;font-size:.8125rem;color:var(--ink-58);}.cart-give-note.jsx-6e40ec5f9ad7bc3f{margin-top:.75rem;font-size:.8125rem;color:var(--ink-58);}",
               }),
             ],
           });

@@ -93,7 +93,7 @@
                   children: [
                     (0, s.jsx)("title", {
                       className: "jsx-f07b795c7c515866",
-                      children: "About MouthPad",
+                      children: "О компании MouthPad",
                     }),
                     (0, s.jsx)("meta", {
                       name: "description",
@@ -113,7 +113,7 @@
                     }),
                     (0, s.jsx)("meta", {
                       property: "og:title",
-                      content: "About MouthPad",
+                      content: "О компании MouthPad",
                       className: "jsx-f07b795c7c515866",
                     }),
                     (0, s.jsx)("meta", {
@@ -169,7 +169,7 @@
                         className: "jsx-f07b795c7c515866 ed-chapter",
                         children: (0, s.jsx)("span", {
                           className: "jsx-f07b795c7c515866 ed-label",
-                          children: "About",
+                          children: "О нас",
                         }),
                       }),
                       (0, s.jsx)("h1", {
@@ -183,7 +183,7 @@
                           (0, s.jsxs)("p", {
                             className: "jsx-f07b795c7c515866",
                             children: [
-                              "MouthPad builds ",
+                              "MouthPad создаёт ",
                               (0, s.jsx)("strong", {
                                 className: "jsx-f07b795c7c515866",
                                 children: "Skinware",
@@ -211,7 +211,7 @@
                           "jsx-f07b795c7c515866 ed-chapter about-team-head",
                         children: (0, s.jsx)("span", {
                           className: "jsx-f07b795c7c515866 ed-label",
-                          children: "The team",
+                          children: "Команда",
                         }),
                       }),
                       (0, s.jsx)("h2", {
@@ -231,7 +231,7 @@
                         }),
                       }),
                       (0, s.jsx)("ul", {
-                        "aria-label": "Team members",
+                        "aria-label": "Участники команды",
                         className: "jsx-f07b795c7c515866 ed-team-roster",
                         children: [...b.x1]
                           .sort((e, a) => e.name.localeCompare(a.name))
@@ -259,7 +259,7 @@
                             children: (0, s.jsx)("span", {
                               id: "careers-label",
                               className: "jsx-f07b795c7c515866 ed-label",
-                              children: "Careers",
+                              children: "Карьера",
                             }),
                           }),
                           (0, s.jsx)("h2", {
@@ -291,7 +291,7 @@
                                 children: (0, s.jsx)("span", {
                                   id: "open-positions",
                                   className: "jsx-f07b795c7c515866 ed-label",
-                                  children: "Open positions",
+                                  children: "Открытые вакансии",
                                 }),
                               }),
                               (0, s.jsx)("ul", {
@@ -327,7 +327,7 @@
                                             "aria-hidden": "true",
                                             className:
                                               "jsx-f07b795c7c515866 go ed-label",
-                                            children: "View posting →",
+                                            children: "Смотреть вакансию →",
                                           }),
                                         ],
                                       }),
@@ -362,7 +362,7 @@
                 (0, s.jsx)(r(), {
                   id: "f07b795c7c515866",
                   children:
-                    ".about-mission.jsx-f07b795c7c515866{margin-top:var(--page-body-gap);max-width:58ch;font-size:var(--t-body-size);line-height:var(--t-body-leading);letter-spacing:var(--t-body-track);color:var(--ink)}.about-mission.jsx-f07b795c7c515866 strong{font-weight:600}.about-mission.jsx-f07b795c7c515866 p.jsx-f07b795c7c515866+p.jsx-f07b795c7c515866{margin-top:1.4em}.about-team-head.jsx-f07b795c7c515866{margin-top:clamp(4rem,10vw,7rem)}.about-team-h.jsx-f07b795c7c515866{margin-top:clamp(1.25rem,3vw,2rem);font-size:var(--t-way-size);line-height:var(--t-way-leading);letter-spacing:var(--t-way-track);font-weight:600;max-width:20ch;text-wrap:balance}.about-careers.jsx-f07b795c7c515866{margin-top:clamp(4rem,10vw,7rem);scroll-margin-top:clamp(5rem,10vw,7rem)}.about-careers-h.jsx-f07b795c7c515866{margin-top:clamp(1.25rem,3vw,2rem);font-size:var(--t-way-size);line-height:var(--t-way-leading);letter-spacing:var(--t-way-track);font-weight:600;max-width:20ch;text-wrap:balance}.about-careers-intro.jsx-f07b795c7c515866{margin-top:var(--page-body-gap);max-width:60ch;font-size:var(--t-body-size);line-height:var(--t-body-leading);letter-spacing:var(--t-body-track);color:var(--ink-72)}",
+                    ".about-mission.jsx-f07b795c7c515866{margin-top:var(--page-body-gap);font-size:var(--t-body-size);line-height:var(--t-body-leading);letter-spacing:var(--t-body-track);color:var(--ink)}.about-mission.jsx-f07b795c7c515866 strong{font-weight:600}.about-mission.jsx-f07b795c7c515866 p.jsx-f07b795c7c515866+p.jsx-f07b795c7c515866{margin-top:1.4em}.about-team-head.jsx-f07b795c7c515866{margin-top:clamp(4rem,10vw,7rem)}.about-team-h.jsx-f07b795c7c515866{margin-top:clamp(1.25rem,3vw,2rem);font-size:var(--t-way-size);line-height:var(--t-way-leading);letter-spacing:var(--t-way-track);font-weight:600;text-wrap:balance}.about-careers.jsx-f07b795c7c515866{margin-top:clamp(4rem,10vw,7rem);scroll-margin-top:clamp(5rem,10vw,7rem)}.about-careers-h.jsx-f07b795c7c515866{margin-top:clamp(1.25rem,3vw,2rem);font-size:var(--t-way-size);line-height:var(--t-way-leading);letter-spacing:var(--t-way-track);font-weight:600;text-wrap:balance}.about-careers-intro.jsx-f07b795c7c515866{margin-top:var(--page-body-gap);font-size:var(--t-body-size);line-height:var(--t-body-leading);letter-spacing:var(--t-body-track);color:var(--ink-72)}",
                 }),
               ],
             })

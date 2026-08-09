@@ -85,7 +85,7 @@
                     (0, s.jsx)("button", {
                       type: "button",
                       className: "contact-us__modal__close",
-                      "aria-label": "Close",
+                      "aria-label": "Закрыть",
                       onClick: t,
                       children: (0, s.jsx)(h(), {
                         className: "contact-us__modal__close__img",
@@ -120,7 +120,7 @@
                               className: "contact-us__modal__title",
                               children:
                                 "sent" === n
-                                  ? "Thanks."
+                                  ? "Спасибо."
                                   : "Что-то пошло не так.",
                             }),
                             (0, s.jsx)("p", {
@@ -255,7 +255,7 @@
                     className: "jsx-198a542032344af ed-chapter",
                     children: (0, s.jsx)("span", {
                       className: "jsx-198a542032344af ed-label",
-                      children: "Contact",
+                      children: "Контакты",
                     }),
                   }),
                   (0, s.jsx)("h1", {
@@ -307,12 +307,12 @@
                         children: [
                           (0, s.jsx)("span", {
                             className: "jsx-198a542032344af ed-label",
-                            children: "Support",
+                            children: "Поддержка",
                           }),
                           (0, s.jsxs)(d(), {
                             className: "ed-link",
                             href: b.cK,
-                            children: [(0, s.jsx)(g.A, {}), " Manual"],
+                            children: [(0, s.jsx)(g.A, {}), " Инструкция"],
                           }),
                         ],
                       }),
@@ -321,7 +321,7 @@
                         children: [
                           (0, s.jsx)("span", {
                             className: "jsx-198a542032344af ed-label",
-                            children: "Updates",
+                            children: "Обновления",
                           }),
                           (0, s.jsx)("button", {
                             type: "button",
@@ -343,7 +343,7 @@
               (0, s.jsx)(i(), {
                 id: "198a542032344af",
                 children:
-                  ".contact-page.jsx-198a542032344af{text-align:left;padding-block:clamp(2rem,6vw,4rem)clamp(4rem,10vw,7rem)}.contact-title.jsx-198a542032344af{margin-top:clamp(1.75rem,4vw,3rem);font-size:var(--t-section-size);font-weight:600;line-height:var(--t-section-leading);letter-spacing:var(--t-section-track)}.contact-body.jsx-198a542032344af{margin-top:var(--page-body-gap);max-width:46ch;font-size:var(--t-body-size);line-height:var(--t-body-leading);letter-spacing:var(--t-body-track);color:var(--ink-72)}.contact-give.jsx-198a542032344af{margin-top:1.1rem;max-width:46ch;font-size:var(--t-body-size);line-height:var(--t-body-leading);letter-spacing:var(--t-body-track);color:var(--ink-72)}.contact-paths.jsx-198a542032344af{list-style:none;margin-top:clamp(2.5rem,6vw,4rem);padding:0;max-width:640px}.contact-path.jsx-198a542032344af{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem 2rem;border-top:1px solid var(--hair);padding-block:1.4rem}.contact-path.jsx-198a542032344af:last-child{border-bottom:1px solid var(--hair)}.contact-path.jsx-198a542032344af .ed-label.jsx-198a542032344af{min-width:6.5rem}.contact-modal-open.jsx-198a542032344af{background:transparent;border:0;border-bottom:1px solid var(--ink-72);border-radius:0;padding:0;font:inherit;text-align:left;color:var(--ink);cursor:pointer;transition:border-color.2s var(--ease)}.contact-modal-open.jsx-198a542032344af:hover{border-bottom-color:var(--ink)}",
+                  ".contact-page.jsx-198a542032344af{text-align:left;padding-block:clamp(2rem,6vw,4rem)clamp(4rem,10vw,7rem)}.contact-title.jsx-198a542032344af{margin-top:clamp(1.75rem,4vw,3rem);font-size:var(--t-section-size);font-weight:600;line-height:var(--t-section-leading);letter-spacing:var(--t-section-track)}.contact-body.jsx-198a542032344af{margin-top:var(--page-body-gap);font-size:var(--t-body-size);line-height:var(--t-body-leading);letter-spacing:var(--t-body-track);color:var(--ink-72)}.contact-give.jsx-198a542032344af{margin-top:1.1rem;font-size:var(--t-body-size);line-height:var(--t-body-leading);letter-spacing:var(--t-body-track);color:var(--ink-72)}.contact-paths.jsx-198a542032344af{list-style:none;margin-top:clamp(2.5rem,6vw,4rem);padding:0;max-width:640px}.contact-path.jsx-198a542032344af{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem 2rem;border-top:1px solid var(--hair);padding-block:1.4rem}.contact-path.jsx-198a542032344af:last-child{border-bottom:1px solid var(--hair)}.contact-path.jsx-198a542032344af .ed-label.jsx-198a542032344af{min-width:6.5rem}.contact-modal-open.jsx-198a542032344af{background:transparent;border:0;border-bottom:1px solid var(--ink-72);border-radius:0;padding:0;font:inherit;text-align:left;color:var(--ink);cursor:pointer;transition:border-color.2s var(--ease)}.contact-modal-open.jsx-198a542032344af:hover{border-bottom-color:var(--ink)}",
               }),
             ],
           })
@@ -555,7 +555,7 @@
                       " ",
                       (0, s.jsx)("span", {
                         className: "jsx-c576521bd37e818f mlf-opt",
-                        children: "Optional",
+                        children: "Необязательно",
                       }),
                     ],
                   }),
